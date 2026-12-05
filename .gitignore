@@ -1,0 +1,118 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+secrets/
+
+# Ruff
+
+.ruff_cache/
+
+# Pyright
+
+.pyright/
+
+# Pytest
+
+.pytest_cache/
+.tox/
+.nox/
+
+# Coverage
+
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+coverage.json
+*.cover
+*.py,cover
+
+# Node.js / pnpm
+
+node_modules/
+.pnpm-store/
+.npm/
+package-lock.json
+yarn.lock
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Husky
+
+.husky/_/
+
+# Frontend / Vite / TypeScript
+
+.vite/
+*.tsbuildinfo
+dist-ssr/
+coverage/
+
+# PostgreSQL
+
+postgres_data/
+pgdata/
+*.dump
+*.backup
+
+# Docker
+
+compose.override.yml
+compose.override.yaml
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Logs and temporary files
+
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.cache/
+tmp/
+temp/
+
+# IDEs and editors
+
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.history/
+
+# Operating systems
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
